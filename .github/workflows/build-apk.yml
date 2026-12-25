@@ -1,11 +1,11 @@
-name: Build Poco F3 AI Camera APK
+name: Build PocoLens AI Camera APK
 on: [push, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o PocoF3_AI_Camera_Project.zip
+      - run: unzip -o PocoLensAI_v3_ESRGAN.zip
       - uses: actions/setup-java@v4
         with:
           java-version: '17'
